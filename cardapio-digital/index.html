@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Black Burger House — cardápio digital. Hambúrgueres artesanais, combos e muito mais. Peça pelo WhatsApp."
+    />
+    <title>Black Burger House — Cardápio Digital</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#cardapio">Pular para o cardápio</a>
+
+    <header class="site-header" id="topo">
+      <div class="site-header__inner">
+        <a class="logo" href="#topo" id="logo-link" aria-label="Black Burger House — início">
+          <span class="logo__wordmark" id="logo-wordmark">
+            <span class="logo__mark">BB</span>
+            <span class="logo__text">Black Burger<span class="logo__accent">House</span></span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Principal">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#promocoes">Promoções</a>
+          <a href="#destaques">Destaques</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="btn btn--primary btn--compact header-cta" href="#" data-whatsapp-cta="header">
+          <img class="btn__icon" data-asset-icon="whatsapp" src="" alt="" width="18" height="18" />
+          WhatsApp
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-drawer__nav" aria-label="Menu mobile">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#promocoes">Promoções</a>
+          <a href="#destaques">Destaques</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Cardápio digital</p>
+          <h1 class="hero__title" id="hero-title"></h1>
+          <p class="hero__slogan" id="hero-slogan"></p>
+          <p class="hero__desc" id="hero-desc"></p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#" data-whatsapp-cta="hero">
+              <img class="btn__icon" data-asset-icon="whatsapp" src="" alt="" width="22" height="22" />
+              Pedir no WhatsApp
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#cardapio">Ver cardápio</a>
+          </div>
+          <ul class="hero__trust" aria-label="Diferenciais">
+            <li>Ingredientes selecionados</li>
+            <li>Preparo na hora</li>
+            <li>Retirada e delivery via WhatsApp</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <img
+            class="hero__img"
+            id="hero-image"
+            src=""
+            alt="Composição de hambúrguer artesanal premium"
+            width="400"
+            height="320"
+            loading="eager"
+          />
+        </div>
+      </section>
+
+      <nav class="category-bar" aria-label="Categorias do cardápio">
+        <div class="category-bar__track" id="category-chips"></div>
+      </nav>
+
+      <section class="section section--cardapio" id="cardapio" aria-labelledby="cardapio-title">
+        <div class="section__head">
+          <h2 class="section__title" id="cardapio-title">Cardápio</h2>
+          <p class="section__subtitle">Toque em uma categoria para filtrar. Preços em reais.</p>
+        </div>
+        <div class="products-grid" id="products-grid" role="list"></div>
+        <p class="empty-state" id="products-empty" hidden>Nenhum item nesta categoria.</p>
+      </section>
+
+      <section class="section section--promos" id="promocoes" aria-labelledby="promos-title">
+        <div class="section__head section__head--inline">
+          <h2 class="section__title" id="promos-title">Promoções</h2>
+          <p class="section__subtitle">Ofertas e campanhas — peça pelo WhatsApp e confirme disponibilidade.</p>
+        </div>
+        <div class="promo-grid" id="promo-grid"></div>
+      </section>
+
+      <section class="section section--highlights" id="destaques" aria-labelledby="destaques-title">
+        <div class="section__head">
+          <h2 class="section__title" id="destaques-title">Destaques da casa</h2>
+          <p class="section__subtitle">Os mais pedidos pela galera — provados e aprovados.</p>
+        </div>
+        <div class="highlights-row" id="highlights-row" role="list"></div>
+      </section>
+
+      <section class="section section--about" id="sobre" aria-labelledby="sobre-title">
+        <div class="about-card">
+          <h2 class="section__title" id="sobre-title"></h2>
+          <div class="about-card__body" id="about-body"></div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="contato" aria-labelledby="contato-title">
+        <div class="section__head">
+          <h2 class="section__title" id="contato-title">Contato &amp; funcionamento</h2>
+          <p class="section__subtitle">Horários, local e redes — tudo para você chegar ou chamar no zap.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 class="contact-card__title contact-card__title--iconrow">
+              <img
+                class="contact-card__title-icon"
+                data-asset-icon="hours"
+                src=""
+                alt=""
+                width="22"
+                height="22"
+              />
+              Horário
+            </h3>
+            <ul class="hours-list" id="hours-list"></ul>
+          </div>
+          <div class="contact-card">
+            <h3 class="contact-card__title">Endereço</h3>
+            <p class="contact-card__text" id="address-text"></p>
+            <a class="btn btn--secondary" id="maps-link" href="#" target="_blank" rel="noopener noreferrer">
+              <img class="btn__icon" data-asset-icon="mapPin" src="" alt="" width="18" height="18" />
+              Abrir no mapa
+            </a>
+          </div>
+          <div class="contact-card">
+            <h3 class="contact-card__title">Redes &amp; WhatsApp</h3>
+            <p class="contact-card__text">
+              <a class="link-inline" id="instagram-link" href="#" target="_blank" rel="noopener noreferrer">
+                <img class="link-inline__icon" data-asset-icon="instagram" src="" alt="" width="18" height="18" />
+                <span id="instagram-handle"></span>
+              </a>
+            </p>
+            <p class="contact-card__muted" id="whatsapp-display"></p>
+            <a class="btn btn--primary" href="#" data-whatsapp-cta="contact">
+              <img class="btn__icon" data-asset-icon="whatsapp" src="" alt="" width="20" height="20" />
+              Chamar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="logo__mark logo__mark--footer">BB</span>
+          <p class="site-footer__name" id="footer-store-name"></p>
+          <p class="site-footer__tag">Cardápio digital · MVP frontend reutilizável</p>
+        </div>
+        <nav class="site-footer__links" aria-label="Rodapé">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#promocoes">Promoções</a>
+          <a href="#contato">Contato</a>
+          <a href="#topo">Voltar ao topo</a>
+        </nav>
+        <p class="site-footer__copy">&copy; <span id="footer-year"></span> Black Burger House. Uso demonstrativo.</p>
+      </div>
+    </footer>
+
+    <a
+      class="fab-whatsapp"
+      href="#"
+      data-whatsapp-cta="fab"
+      aria-label="Pedir pelo WhatsApp"
+      title="WhatsApp"
+    >
+      <img data-asset-icon="whatsapp" src="" alt="" width="28" height="28" />
+    </a>
+
+    <script src="data/menu.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
